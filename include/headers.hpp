@@ -2,7 +2,9 @@
 #define UTILS_HPP
 
 #include <string>
+#include <tuple>
 #include <iostream>
+#include <vector>
 
 // Simple utility function declaration
 std::string greet(const std::string& name);

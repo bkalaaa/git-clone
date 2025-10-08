@@ -7,6 +7,18 @@
 *.o
 *.obj
 
+
+# external deps
+include/cxxopts.hpp
+
+# Build artifacts
+build/
+.cache/
+compile_commands.json
+
+# Third-party headers
+include/cxxopts.hpp
+
 # Precompiled Headers
 *.gch
 *.pch
