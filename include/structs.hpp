@@ -17,12 +17,12 @@ struct Blob {
 
 struct Tree {
     Name_t Name;
-    std::vector<Blob*> directory{};
+    std::vector<BlobPtr*> directory;
 };
 
 struct Commit {
     std::string Name;
-    Tree* root_tree;
+    Tree* root_tree = NULL;
 };
 
 struct CommitStack {
@@ -31,7 +31,7 @@ struct CommitStack {
 
 struct Branch {
     std::string Name;
-    CommitStack Commits;
+    CommitStack Commits{};
 };
 
 #endif // STRUCTS_HPP

@@ -5,9 +5,9 @@
 #include <tuple>
 #include <iostream>
 #include <vector>
-#include <cstdio>
+#include <stdio.h>
 
-#include <structs.hpp>
+
 
 // Simple utility function declaration
 std::string greet(const std::string& name);
