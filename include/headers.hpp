@@ -5,6 +5,9 @@
 #include <tuple>
 #include <iostream>
 #include <vector>
+#include <cstdio>
+
+#include <structs.hpp>
 
 // Simple utility function declaration
 std::string greet(const std::string& name);
@@ -14,4 +17,4 @@ inline void log_message(const std::string& msg) {
     std::cout << "[LOG] " << msg << std::endl;
 }
 
-#endif // UTILS_HPP÷÷
+#endif // UTILS_HPP
